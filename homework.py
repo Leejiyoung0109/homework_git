@@ -7,8 +7,6 @@ if age >= 20:
 else:
     status = "미성년자"
 
-result = [name, status]
-
 print(name + "은 " + status + "입니다.")
 
 #2번
@@ -36,7 +34,7 @@ user = {
 input_id = "admin"
 input_pw = "1234"
 
-if input_id == user["id"] and input_pw == user["password"] and user["is_active"] == True:
+if input_id == user["id"] and input_pw == user["password"] and user["is_active"]:
     print("로그인 성공")
 else:
     print("로그인 실패")
